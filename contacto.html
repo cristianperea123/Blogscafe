@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogDeCafé</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Permanent+Marker&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+
+        <!--Se crea la clase contenedor para que el contenido del logo y la navegacion este contenido en un espacio determinado-->
+        <div class="contenedor">
+            <div class="barra">
+                <!--Crear logo pero con letras-->
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar-texto">Blog<span class="logo__bold">DeCafé</span></h1> <!--Se añadio la etiqueta span para luego darle estilos solo a esa parte-->
+                </a> <!--fin de logo pero con letras-->
+                
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+
+                </nav>
+            </div>
+
+        </div>
+
+        <div class="header__texto">
+            <h2 class="no-margin">Blog de café con cosejos y cursos</h2>
+
+            <p class="no-margin">Aprende de los expertos con las mejores recetas y consejos</p>
+
+        </div>
+
+    </header>
+
+
+    <main class="contenedor">
+        <h3 class="centrar-texto">Contacto</h3>
+
+        <div class="contacto-bg">
+
+        </div>
+
+        <form class="formulario">
+            <div class="campo">
+                <label class="campo__label" for="nombre">Nombre</label>
+                <input class="campo__field" type="text" placeholder="Tu nombre" id="nombre"> <!--El placeholder es para que se muestre en un campo del formulario un pequeño mensaje que indique que datos van en ese campo-->
+
+                <!--la clase for en el label y el id en el input se crean para mejorar la navegacion a las personas ciegas. Cuando le den clic en el label se activa el input-->
+
+            </div>
+
+            <div class="campo">
+                <label class="campo__label" for="email">E-mail</label>
+                <input class="campo__field" type="email" placeholder="Tu E-mail" id="email"> 
+
+            </div>
+
+            <div class="campo">
+                <label class="campo__label" for="nensaje">Mensaje</label>
+                <textarea class="campo__field campo__field--textarea" id="mensaje"></textarea> <!--El textarea es para un campo de mensaje y que se pueda cambiar de tamaño-->
+
+            </div>
+
+            <div class="campo">
+                <input type="submit" value="Enviar" class="boton boton--primario"> 
+
+            </div>
+
+        </form>
+
+
+       
+
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra">
+                <!--Crear logo pero con letras-->
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar-texto">Blog<span class="logo__bold">DeCafé</span></h1> <!--Se añadio la etiqueta span para luego darle estilos solo a esa parte-->
+                </a> <!--fin de logo pero con letras-->
+                
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+
+                </nav>
+            </div>
+
+        </div>
+
+
+    </footer>
+
+    
+</body>
+</html>
